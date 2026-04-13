@@ -1,0 +1,3 @@
+32.56
+Rectangle{width=5.1, length=7.8, color='null'}
+The end of the file
